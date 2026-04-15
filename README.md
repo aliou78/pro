@@ -16,10 +16,17 @@ Portfolio professionnel moderne et responsive créé avec HTML5, CSS3 et JavaScr
 ## 📁 Structure du Projet
 
 ```
-por/
-├── index.html              # Structure HTML
+profilio/
+├── index.html              # Page principale du portfolio
+├── cv.html                 # CV en ligne
 ├── style.css               # Styles et design
 ├── script.js               # Interactivité JavaScript
+├── assets/
+│   └── images/
+│       ├── profile.png     # Photo de profil
+│       ├── projet1.png     # Capture projet SamaÉcole
+│       ├── projet2.png     # Capture projet SAMA PLAINTES
+│       └── projet3.png     # Capture projet MonBudget
 ├── GUIDE_DEPLOIEMENT.md    # Guide de déploiement
 └── README.md               # Ce fichier
 ```

@@ -535,7 +535,7 @@ body {
     width: 210px;
     height: 210px;
     border-radius: 50%;
-    background-image: url('profile.png');
+    background-image: url('assets/images/profile.png');
     background-size: cover;
     background-position: center;
     box-shadow: 0 8px 32px rgba(255, 107, 53, 0.3), 0 0 0 6px #ff6b35;
@@ -1208,21 +1208,21 @@ section {
 }
 
 .project-image-1 {
-    background-image: url('projet1.png');
+    background-image: url('assets/images/projet1.png');
     background-size: cover;
     background-position: center;
     transition: transform 0.6s ease;
 }
 
 .project-image-2 {
-    background-image: url('projet2.png');
+    background-image: url('assets/images/projet2.png');
     background-size: cover;
     background-position: center;
     transition: transform 0.6s ease;
 }
 
 .project-image-3 {
-    background-image: url('projet3.png');
+    background-image: url('assets/images/projet3.png');
     background-size: cover;
     background-position: center;
     transition: transform 0.6s ease;
